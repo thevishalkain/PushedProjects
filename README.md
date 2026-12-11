@@ -1,3 +1,14 @@
+## 📂 Project Index
+
+| Project | Description | File |
+|----------|-------------|------|
+| 🧮 Calculator | Basic arithmetic calculator with user input | `Calculator.py` |
+| 🎯 Guessing Game | Random number guessing game with hints and attempt counter | `Guessing Game.py` |
+| ✊✋✌️ Rock Paper Scissors | Play against the computer with replay functionality | `Rock Paper Scissors.py` |
+
+---
+
+
 ### 🧮 Calculator
  
 A simple calculator application built using Python.
@@ -14,7 +25,6 @@ A simple calculator application built using Python.
 ---
 
 ## 🎯 Guessing Game
-
 A command-line number guessing game built using Python.
 
 ### Features
