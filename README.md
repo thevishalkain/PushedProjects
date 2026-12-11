@@ -12,7 +12,24 @@ A simple calculator application built using Python.
 **File:** `Calculator.py`
  
 ---
- 
+
+## 🎯 Guessing Game
+
+A command-line number guessing game built using Python.
+
+### Features
+
+- Random number generation between 1 and 50
+- Unlimited guessing attempts
+- Helpful hints ("Too High" / "Too Low")
+- Attempt counter to track performance
+- Exit option using:
+  - `exit`
+  - `quit`
+  - `stop`
+
+---
+
 ### ✊✋✌️ Rock Paper Scissors
  
 A command-line implementation of the classic Rock-Paper-Scissors game.
