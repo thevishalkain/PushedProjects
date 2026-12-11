@@ -38,6 +38,8 @@ A command-line number guessing game built using Python.
   - `quit`
   - `stop`
 
+**File:** `Guessing Game.py`
+
 ---
 
 ### ✊✋✌️ Rock Paper Scissors
