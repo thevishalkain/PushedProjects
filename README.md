@@ -5,9 +5,67 @@
 | 🧮 Calculator | Basic arithmetic calculator with user input | `Calculator.py` |
 | 🎯 Guessing Game | Random number guessing game with hints and attempt counter | `Guessing Game.py` |
 | ✊✋✌️ Rock Paper Scissors | Play against the computer with replay functionality | `Rock Paper Scissors.py` |
-
+| 🎲 Rolling Dice | Interactive dice roller with animated rolls, GUI, and roll counter | `Rolling Dice.py` |
 ---
 
+
+## 🎲 Rolling Dice
+
+An interactive Dice Roller application developed using Python's
+Tkinter library. This project simulates rolling a six-sided dice
+with smooth animations, an attractive dark-themed graphical
+interface, and a roll counter.
+
+### 🚀 Features
+
+- 🎲 **Random Dice Generation:** Generates random numbers between 1 and 6.
+- 🎨 **Graphical User Interface:** Built using Python Tkinter.
+- 🔄 **Animated Dice Rolling:** Displays changing dice faces during each roll.
+- 🔢 **Roll Counter:** Tracks the total number of completed dice rolls.
+- 🖱️ **Interactive Button:** Roll the dice using the ROLL DICE button.
+- ⌨️ **Keyboard Shortcut:** Press the Spacebar to roll the dice.
+- 🌙 **Dark Theme:** Modern interface with dark background and green button.
+- 🔒 **Multiple Roll Prevention:** Prevents simultaneous dice rolls.
+
+### 🛠️ Technologies Used
+
+- **Python 3**
+- **Tkinter:** Graphical User Interface
+- **Random:** Random number generation
+- **Canvas:** Drawing dice faces
+- **Event Handling:** Managing button clicks and keyboard input
+
+### ⚙️ How It Works
+
+1. Launch the application.
+2. A graphical window displays the initial dice face.
+3. Click **ROLL DICE** or press the **Spacebar**.
+4. The dice animation starts.
+5. Random dice faces appear during the animation.
+6. The animation stops and displays the final dice value.
+7. The total roll counter increases by one.
+8. Click **ROLL AGAIN** to continue playing.
+
+### 🧠 Python Concepts Practiced
+
+- Variables and Data Types
+- Functions and Parameters
+- Dictionaries
+- For Loops
+- Conditional Statements
+- Random Number Generation
+- Tkinter GUI Development
+- Canvas Drawing
+- Lambda Functions
+- Event Handling
+- Global Variables
+- Animation using `root.after()`
+
+### 📂 Project File
+
+📄 [Rolling Dice.py](Rolling%20Dice.py)
+
+---
 
 ### 🧮 Calculator
  
@@ -20,7 +78,7 @@ A simple calculator application built using Python.
 - Division
 - User-friendly interaction
  
-**File:** `Calculator.py`
+**File:** [Calculator.py](Calculator.py)
  
 ---
 
@@ -38,7 +96,7 @@ A command-line number guessing game built using Python.
   - `quit`
   - `stop`
 
-**File:** `Guessing Game.py`
+**File:** [Guessing Game.py](Guessing%20Game.py)
 
 ---
 
@@ -53,7 +111,7 @@ A command-line implementation of the classic Rock-Paper-Scissors game.
 - Replay functionality
 - Beginner-friendly Python logic
  
-**File:** `Rock Paper Scissors.py`
+**File:** [Rock Paper Scissors.py](Rock%20Paper%20Scissors.py)
  
 ---
  
