@@ -65,7 +65,7 @@ def draw_dice(number):
 
     # Draw the square representing the dice face.
     canvas.create_rectangle(
-        20, 20,            # Top-left corner cosrdinates
+        20, 20,            # Top-left corner coordinates
         180, 180,          # Bottom-right corner coordinates
         fill=DICE_COLOR,   # Fill the square with white.
         outline=""         # Remove the square's outline.
@@ -83,7 +83,7 @@ def draw_dice(number):
             center_x - 10,    # Left boundary.
             center_y - 10,    # Top boundary.
             center_x + 10,    # Right boundary.
-            center_y + 10,    # Botton boundary.
+            center_y + 10,    # Bottom boundary.
             fill=DOT_COLOR,   # Dot color.
             outline = ""      # Remove the dot outline.
         ) 
