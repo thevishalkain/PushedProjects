@@ -6,6 +6,9 @@
 | 🎯 Guessing Game | Random number guessing game with hints and attempt counter | `Guessing Game.py` |
 | ✊✋✌️ Rock Paper Scissors | Play against the computer with replay functionality | `Rock Paper Scissors.py` |
 | 🎲 Rolling Dice | Interactive dice roller with animated rolls, GUI, and roll counter | `Rolling Dice.py` |
+| 🌦️ Weather GUI | A Python desktop application that displays real-time weather information using Tkinter and the OpenWeatherMap API | `Weather App.py` |
+
+
 ---
 
 
@@ -16,7 +19,7 @@ Tkinter library. This project simulates rolling a six-sided dice
 with smooth animations, an attractive dark-themed graphical
 interface, and a roll counter.
 
-### 🚀 Features
+#### 🚀 Features
 
 - 🎲 **Random Dice Generation:** Generates random numbers between 1 and 6.
 - 🎨 **Graphical User Interface:** Built using Python Tkinter.
@@ -27,7 +30,7 @@ interface, and a roll counter.
 - 🌙 **Dark Theme:** Modern interface with dark background and green button.
 - 🔒 **Multiple Roll Prevention:** Prevents simultaneous dice rolls.
 
-### 🛠️ Technologies Used
+#### 🛠️ Technologies Used
 
 - **Python 3**
 - **Tkinter:** Graphical User Interface
@@ -35,7 +38,7 @@ interface, and a roll counter.
 - **Canvas:** Drawing dice faces
 - **Event Handling:** Managing button clicks and keyboard input
 
-### ⚙️ How It Works
+#### ⚙️ How It Works
 
 1. Launch the application.
 2. A graphical window displays the initial dice face.
@@ -46,7 +49,7 @@ interface, and a roll counter.
 7. The total roll counter increases by one.
 8. Click **ROLL AGAIN** to continue playing.
 
-### 🧠 Python Concepts Practiced
+#### 🧠 Python Concepts Practiced
 
 - Variables and Data Types
 - Functions and Parameters
@@ -61,23 +64,25 @@ interface, and a roll counter.
 - Global Variables
 - Animation using `root.after()`
 
-### 📂 Project File
+#### 📂 Project File
 
 📄 [Rolling Dice.py](Rolling%20Dice.py)
 
 ---
 
-### 🧮 Calculator
+## 🧮 Calculator
  
 A simple calculator application built using Python.
  
-#### Features
+#### 🚀 Features
 - Addition
 - Subtraction
 - Multiplication
 - Division
 - User-friendly interaction
- 
+
+#### 📂 Project File
+
 **File:** [Calculator.py](Calculator.py)
  
 ---
@@ -85,7 +90,7 @@ A simple calculator application built using Python.
 ## 🎯 Guessing Game
 A command-line number guessing game built using Python.
 
-### Features
+#### 🚀 Features
 
 - Random number generation between 1 and 50
 - Unlimited guessing attempts
@@ -96,20 +101,75 @@ A command-line number guessing game built using Python.
   - `quit`
   - `stop`
 
+#### 📂 Project File
+
 **File:** [Guessing Game.py](Guessing%20Game.py)
+
 
 ---
 
-### ✊✋✌️ Rock Paper Scissors
+
+## 🌦️ Weather GUI Application
+
+A Python-based weather application developed using Tkinter and the OpenWeatherMap API. This project allows users to search for a city and view real-time weather information through a simple graphical user interface.
+
+#### 🚀 Features
+
+- 🌍 City Search: Enter a city name to retrieve weather information.
+- 🌡️ Temperature: Displays temperature in Celsius (°C).
+- 🌬️ Atmospheric Pressure: Shows pressure in hPa.
+- 💧 Humidity: Displays humidity percentage.
+- ☁️ Weather Description: Shows current weather conditions.
+- 🔘 Interactive Buttons: Submit to fetch weather and Clear to reset fields.
+- ⚠️ Error Handling: Handles invalid cities, API errors, and connection issues.
+  
+#### 🛠️ Technologies Used
+
+- Python 3: Core programming language.
+- Tkinter: GUI development.
+- Requests: Fetching weather information.
+- OpenWeatherMap API: Real-time weather data.
+- JSON: Processing API responses.
+
+#### ⚙️ How It Works
+
+- Run the Python application.
+- Enter a city name.
+- Click Submit to fetch weather information.
+- View temperature, pressure, humidity, and weather conditions.
+- Click Clear to reset all fields.
+
+#### 📥 Installation
+
+1. Install the required library:
+  pip install requests
+
+3. Add your OpenWeatherMap API key:
+  api_key = "YOUR_API_KEY"
+
+4. Run the application:
+  python weather_app.py
+
+⚠️ Keep your API key private. Do not upload your actual key to GitHub.
+
+#### 📂 Project File
+
+**File:** [Weather App.py](Weather%20App.py)
+
+---
+
+## ✊✋✌️ Rock Paper Scissors
  
 A command-line implementation of the classic Rock-Paper-Scissors game.
  
-#### Features
+#### 🚀 Features
 - User vs Computer gameplay
 - Random move generation
 - Winner determination
 - Replay functionality
 - Beginner-friendly Python logic
+
+#### 📂 Project File
  
 **File:** [Rock Paper Scissors.py](Rock%20Paper%20Scissors.py)
  
@@ -163,7 +223,7 @@ If you find improvements, feel free to:
 - Submit a Pull Request
  
 ---
- 
+
 ## 👨‍💻 Author
  
 ### Vishal
